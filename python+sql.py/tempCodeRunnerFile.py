@@ -1,0 +1,1 @@
+b.execute('create table AMAZON1(&prod_id,&prod_name char,&prod_cost)')
